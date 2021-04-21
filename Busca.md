@@ -11,6 +11,14 @@
         search_parameters: {"database":"main","material_type":"all","search_mode":"list_all"}
 
 ### Busca por termos
+Por exemplo, termo "machado"
+
+    Método: POST
+    Parâmetros:
+        controller: json
+        module: cataloging.bibliographic
+        action: search
+        search_parameters: {"database":"main","material_type":"all","search_mode":"simple","search_terms":[{"query":"machado"}]}
 ## Resposta
 Formato: JSON
 
