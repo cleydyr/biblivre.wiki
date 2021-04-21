@@ -14,6 +14,8 @@
 ## Resposta
 Formato: JSON
 
+[Exemplo](https://gist.github.com/cleydyr/a2588f61c315f3877579187d4895e697)
+
 Exemplos de caminhos (JSONPath):
     
     $.success: indicador de sucesso em encontrar resultados na busca (boolean)
